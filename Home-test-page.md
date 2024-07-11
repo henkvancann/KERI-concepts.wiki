@@ -1,5 +1,7 @@
 Welcome to the KERI-concepts wiki!
 
+Edit by Kor
+
 [Category: Methodology]
 [Category: Contract]
 
